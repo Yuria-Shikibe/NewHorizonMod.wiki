@@ -1,0 +1,80 @@
+### Block Guide
+
+---
+#### Scalable Turret & Upgrade Block
+
+---
+
+###### Example:
+
+![end-of-era](assets/sprites/blocks/turrets/end-of-era.png)  
+- **_Turret:_** End of Era
+
+![eoe-upgrader](assets/sprites/blocks/special/EOE/end-of-era-upgrader.png)  
+- **_Upgrader:_** End of Era Upgrader
+
+###### Use Steps:
+1. Click the `Upgrader`.
+2. Click target turret, which must be `Scalable`.
+   
+   if all things go right, you can see the link sign between two buildings.
+   ![guide-link](github-pictures/guide/link-upgrade.png)
+3. Click the `Upgrader`.
+4. Click button `Upgrade`.
+   if all things go right, you can see the table of all the upgrade options.
+5. Select the option which you want to upgrade.
+   ![guide-upgrade](github-pictures/guide/ui-upgrade.png)
+   
+- Upgrade needs resource, and the upgrader can take the resource directly from the `Core`. ~~Nice and simple, right?~~
+6. Make the turret function correctly just likes other turrets.
+---
+#### Mass Deliver
+
+---
+![mass-deliver](assets/sprites/blocks/special/mass-deliver.png)
+- **_Deliver:_** Mass Deliver
+
+###### Use Steps:
+1. Click the building.
+2. Select the mod, `input` or `output`.
+   If `input`, choose the item you want to take in the table.
+   
+   You can choose multiple item at the same time.
+   
+   ![guide-mass-deliver](github-pictures/guide/ui-deliver.png)
+3. Select the target just like doing it on the `Mass Driver`.
+
+---
+#### Jump Gate
+
+---
+![jump-gate](assets/sprites/blocks/special/jump-gate.png)
+![jump-gate-junior](assets/sprites/blocks/special/jump-gate-junior.png)
+- **_JumpGate:_** Senior Jump Gate; Junior Jump Gate
+
+###### Use Steps:
+1. Click the building.
+2. Click the button `Spawn`.
+   Then you will see the spawn dialog.
+   ![guide-jump-gate](github-pictures/guide/ui-jump-gate.png)
+3. Select the spawn gangplank just like doing it on the `Mass Driver`.
+   
+- Spawn units needs resource, and the jump gate can take the resource directly from the `Core`.
+- While placing the `Senior Jump Gate`, the `Junior Jump Gate` is required as a base.
+
+---
+#### Player Jump Gate
+
+---
+![player-jump-gate](assets/sprites/blocks/special/player-jump-gate.png)
+- **_PlayerJumpGate:_** Transport a player from a position to another fastly.
+
+###### Use Steps:
+1. Click the building.
+2. Make sure the building isn't locked(You can get and switch the mode through the left button), then tap another `Player Jump Gate` to link.
+2. Make sure you are using a flyable unit and get close enough to the building, then click the button `Teleport` to teleport to the link building.
+
+- Has reloaded time.
+- Requires power to function.
+- Cannot be placed in the server, ~~as you can see that text while placing~~.
+
