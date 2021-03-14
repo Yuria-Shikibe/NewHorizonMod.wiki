@@ -10,7 +10,7 @@
 ![end-of-era](https://github.com/Yuria-Shikibe/NewHorizonMod/blob/v1.7.0.1/assets/sprites/block/turret/end-of-era.png)  
 - **_Turret:_** End of Era
 
-![eoe-upgrader](https://github.com/Yuria-Shikibe/NewHorizonMod/blob/v1.7.0.1/assets/sprites/blocks/special/EOE/end-of-era-upgrader.png)  
+![eoe-upgrader](https://github.com/Yuria-Shikibe/NewHorizonMod/blob/v1.7.0.1/assets/sprites/block/special/EOE/end-of-era-upgrader.png)  
 - **_Upgrader:_** End of Era Upgrader
 
 ###### Use Steps:
@@ -31,7 +31,7 @@
 #### Mass Deliver
 
 ---
-![mass-deliver](https://github.com/Yuria-Shikibe/NewHorizonMod/blob/v1.7.0/assets/sprites/blocks/special/mass-deliver.png)
+![mass-deliver](https://github.com/Yuria-Shikibe/NewHorizonMod/blob/v1.7.0/assets/sprites/block/special/mass-deliver.png)
 - **_Deliver:_** Mass Deliver
 
 ###### Use Steps:
@@ -48,8 +48,8 @@
 #### Jump Gate
 
 ---
-![jump-gate](https://github.com/Yuria-Shikibe/NewHorizonMod/blob/v1.7.0/assets/sprites/blocks/special/jump-gate.png)
-![jump-gate-junior](https://github.com/Yuria-Shikibe/NewHorizonMod/blob/v1.7.0/assets/sprites/blocks/special/jump-gate-junior.png)
+![jump-gate](https://github.com/Yuria-Shikibe/NewHorizonMod/blob/v1.7.0/assets/sprites/block/special/jump-gate.png)
+![jump-gate-junior](https://github.com/Yuria-Shikibe/NewHorizonMod/blob/v1.7.0/assets/sprites/block/special/jump-gate-junior.png)
 - **_JumpGate:_** Senior Jump Gate; Junior Jump Gate
 
 ###### Use Steps:
@@ -66,7 +66,7 @@
 #### Player Jump Gate
 
 ---
-![player-jump-gate](https://github.com/Yuria-Shikibe/NewHorizonMod/blob/v1.7.0/assets/sprites/blocks/special/player-jump-gate.png)
+![player-jump-gate](https://github.com/Yuria-Shikibe/NewHorizonMod/blob/v1.7.0/assets/sprites/block/special/player-jump-gate.png)
 - **_PlayerJumpGate:_** Transport a player from a position to another fastly.
 
 ###### Use Steps:
