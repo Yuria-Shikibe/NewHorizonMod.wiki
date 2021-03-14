@@ -7,10 +7,10 @@
 
 ###### Example:
 
-![end-of-era](https://github.com/Yuria-Shikibe/NewHorizonMod/blob/v1.7.0/assets/sprites/block/turret/end-of-era.png)  
+![end-of-era](https://github.com/Yuria-Shikibe/NewHorizonMod/blob/v1.7.0.1/assets/sprites/block/turret/end-of-era.png)  
 - **_Turret:_** End of Era
 
-![eoe-upgrader](https://github.com/Yuria-Shikibe/NewHorizonMod/blob/v1.7.0/assets/sprites/blocks/special/EOE/end-of-era-upgrader.png)  
+![eoe-upgrader](https://github.com/Yuria-Shikibe/NewHorizonMod/blob/v1.7.0.1/assets/sprites/blocks/special/EOE/end-of-era-upgrader.png)  
 - **_Upgrader:_** End of Era Upgrader
 
 ###### Use Steps:
