@@ -78,3 +78,21 @@
 - Requires power to function.
 - Cannot be placed in the server, ~~as you can see that text while placing~~.
 
+---
+#### Hyperspace Folding Gate & Gravity Gully
+
+---
+![player-jump-gate](https://github.com/Yuria-Shikibe/NewHorizonMod/blob/v1.7.4/assets/sprites/block/defence/hyper-space-warper.png)
+![player-jump-gate](https://github.com/Yuria-Shikibe/NewHorizonMod/blob/v1.7.4/assets/sprites/block/defence/gravity-gully.png)
+
+- **_Hyperspace Folding Gate:_** Transport a group of unit from on side to another.
+
+###### Use Steps:
+1. Click the Hyperspace Folding Gate.
+2. Click button `Select Destination` then click the screen, you will find a cross appears on the position you clicked. Tap the cross, then you can set the destination.
+3. Click button `Select Units` then click the screen, drag the mouse or click the other diagonal point to select all friendly units within a rectangle. Don't forget to click the confirm button below the select rect.
+4. Click button `Transport Units` .
+
+- Has reloaded time.
+- Requires power and other items to function.
+- Available in the server.
