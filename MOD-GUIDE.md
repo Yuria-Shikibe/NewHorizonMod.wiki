@@ -76,7 +76,7 @@
 
 - Has reloaded time.
 - Requires power to function.
-- Cannot be placed in the server, ~~as you can see that text while placing~~.
+- Available in the server.
 
 ---
 #### Hyperspace Folding Gate & Gravity Gully
