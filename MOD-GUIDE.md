@@ -82,8 +82,8 @@
 #### Hyperspace Folding Gate & Gravity Gully
 
 ---
-![player-jump-gate](https://github.com/Yuria-Shikibe/NewHorizonMod/blob/v1.7.4/assets/sprites/block/defence/hyper-space-warper.png)
-![player-jump-gate](https://github.com/Yuria-Shikibe/NewHorizonMod/blob/v1.7.4/assets/sprites/block/defence/gravity-gully.png)
+![hyper-space-warper](https://github.com/Yuria-Shikibe/NewHorizonMod/blob/v1.7.4/assets/sprites/block/defence/hyper-space-warper.png)
+![gravity-gully](https://github.com/Yuria-Shikibe/NewHorizonMod/blob/v1.7.4/assets/sprites/block/defence/gravity-gully.png)
 
 - **_Hyperspace Folding Gate:_** Transport a group of unit from on side to another.
 
