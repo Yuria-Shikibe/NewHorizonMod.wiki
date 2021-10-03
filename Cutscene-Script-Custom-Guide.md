@@ -1,5 +1,6 @@
 # Custom Cutscene Guide
 
+**Used to make map animation script.**
 
 ##FOREWORD
 
@@ -16,6 +17,9 @@
 - Powered by **JavaScript**.
 - Could be stored into the map file after you finish it, making it available without *external files*.
 - Available for multiple-player games and servers.
+- Has in-game debugger. You have to activate these mod settings to access it.
+  - `Debug Mode`
+  - `Tool Panel`
 
 ### Caution
 
