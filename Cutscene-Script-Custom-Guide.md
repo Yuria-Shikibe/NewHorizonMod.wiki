@@ -2,7 +2,7 @@
 
 **Used to make map animation script.**
 
-##FOREWORD
+## FOREWORD
 
 - Though the cutscene script has to do with javascript, it isn't so hard.
 - Of course, you need some grammar to make your journey easier, however the cutscene script is something that likes Lego Bricks. You just need to buffer code blocks one by one then you can maje cutscenes.
