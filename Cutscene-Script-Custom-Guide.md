@@ -307,5 +307,5 @@ public static float getFloatOrNaN(String key){
 ```
 - Used for getting a `float` if an event's data if the string does not contain a parsable `float`, or it will return `Float.NaN`.
 
-~~Sorry I'm too tired, I may finish these in the future. Read `newhorizon.feature.CutsceneScript.java` first~~
+~~Sorry I'm too tired, I may finish these in the future. Read [CutsceneScript.java](https://github.com/Yuria-Shikibe/NewHorizonMod/blob/main/src/newhorizon/feature/CutsceneScript.java) first~~
 
