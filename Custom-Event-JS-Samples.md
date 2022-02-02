@@ -36,6 +36,7 @@ event.action = run(() => {
 event.info = prov(() => "/*Text To Be Showed On HUD | 在HUD上显示的文本*/");
 event.color = prov(() => Pal.head);//Color To Be Showed On HUD | 在HUD上显示的颜色
 handleEvent(event);
+//Copy Above as the constructor|复制以上代码作为构造器
 
 //--------------------------------------------
 //Signal Event|信号事件
@@ -46,6 +47,9 @@ event.action = run(() => {
 event.range = 1200;//The max radius begin to hint the signal | 提示信号的最大半径
 event.position = new Vec2(/*xCoord*/0, /*yCoord*/0); //The position of the source of the signal | 信号源坐标
 handleEvent(event);
+//Copy Above as the constructor|复制以上代码作为构造器
+
+
 
 //Complex Below|下方的事件比较复杂，接口没有完全列出，建议查看源码
 
@@ -58,7 +62,6 @@ event.action = cons(e => {
 //Complex, js knowledge are required|较复杂，需要js知识
 //Check the fields in the class: ObjectiveEvent
 handleEvent(event);
-
 //Copy Above as the constructor|复制以上代码作为构造器
 
 //--------------------------------------------
@@ -73,6 +76,7 @@ event.action = cons(e => {
     //Apply JS Codes Here: What you want to do|请在此处加速关于你想做什么的JS代码
 });
 handleEvent(event);
-
 //Copy Above as the constructor|复制以上代码作为构造器
+
+
 ```
