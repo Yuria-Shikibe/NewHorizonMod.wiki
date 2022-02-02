@@ -13,8 +13,61 @@ event.unitTypeMap = ObjectMap.of(
     //Eg:
     NHUnitTypes.warper, 5, NHUnitTypes.branch, 5, NHUnitTypes.sharp, 10, UnitTypes.flare, 20
 );
+event.reloadTime = 20 * 60; //Interval between alert and inbound|每次从警报到入场的间隔 [Unit:tick]|[单位:帧]
 handleEvent(event);
 //Copy Above as the constructor|复制以上代码作为构造器
+
+//UnitTable|单位引用表
+
+/*
+NHUnitTypes.
+    guardian, //Energy
+    gather, saviour, rhino, //Air-Assist
+    assaulter, anvil, collapser, //Air-2
+    origin, thynomo, aliotiat, tarlidor, annihilation, sin, //Ground-1
+    sharp, branch, warper, striker, naxos, destruction, longinus, hurricane, //Air-1
+    relay, ghost, zarkov, declining; //Navy
+
+UnitTypes.
+    mace;
+    dagger;
+    crawler;
+    fortress
+    scepter;
+    reign;
+    vela;
+    nova;
+    pulsar;
+    quasar;
+    corvus;
+    atrax;
+    spiroct;
+    arkyid;
+    toxopid;
+    flare;
+    eclipse;
+    horizon;
+    zenith;
+    antumbra
+    mono;
+    poly;
+    mega;
+    quad;
+    oct;
+    alpha;
+    beta;
+    gamma;
+    risso;
+    minke;
+    bryde;
+    sei;
+    omura;
+    retusa;
+    oxynoe;
+    cyerce;
+    aegires;
+    navanax;
+*/
 
 //--------------------------------------------
 //Raid Event|空袭事件
@@ -24,8 +77,45 @@ event.number = 100; //Shots|发射数
 event.shootDelay = 3; //Spacing between shots|每次发生间隔 [Unit:tick]|[单位:帧]
 event.inaccuracy = 3; //散布/角度
 event.sourceSpread = 200; //The spread range of shoot positions|射击源的散布范围
+event.reloadTime = 60 * 60; //Interval between alert and raid|每次从警报到袭击的间隔 [Unit:tick]|[单位:帧]
 handleEvent(event);
 //Copy Above as the constructor|复制以上代码作为构造器
+
+/*
+    NHBullets.
+        ultFireball,
+        synchroZeta, synchroThermoPst, synchroFusion, synchroPhase,
+        longRangeShoot, longRangeShootRapid, longRangeShootSplash, mineShoot,
+        artilleryIrd, artilleryFusion, artilleryPlast, artilleryThermo, artilleryPhase, artilleryMissile,
+        railGun1, railGun2, hurricaneType, polyCloud, missileTitanium, missileThorium, missileZeta, missile, missileStrike,
+        strikeLaser, tear, skyFrag, hurricaneLaser, hyperBlast, hyperBlastLinker, huriEnergyCloud, warperBullet,
+        none, supSky, darkEnrLightning, darkEnrlaser, decayLaser, longLaser, rapidBomb, airRaid,
+        blastEnergyPst, blastEnergyNgt, curveBomb, strikeRocket, annMissile, collapserBullet, collapserLaserSmall, guardianBullet,
+        strikeMissile, arc_9000, empFrag, empBlot2, empBlot3, antiAirSap, eternity, airRaidMissile, destructionRocket;
+
+    Bullets.
+        //artillery
+        artilleryDense, artilleryPlastic, artilleryPlasticFrag, artilleryHoming, artilleryIncendiary, artilleryExplosive,
+
+        //flak
+        flakScrap, flakLead, flakGlass, flakGlassFrag,
+
+        //frag (flak-like but hits ground)
+        fragGlass, fragExplosive, fragPlastic, fragSurge, fragGlassFrag, fragPlasticFrag,
+
+        //missiles
+        missileExplosive, missileIncendiary, missileSurge,
+
+        //standard
+        standardCopper, standardDense, standardThorium, standardHoming, standardIncendiary,
+        standardDenseBig, standardThoriumBig, standardIncendiaryBig,
+
+        //liquid
+        waterShot, cryoShot, slagShot, oilShot, heavyWaterShot, heavyCryoShot, heavySlagShot, heavyOilShot,
+
+        //environment, misc.
+        damageLightning, damageLightningGround, fireball, basicFlame, pyraFlame;
+*/
 
 //--------------------------------------------
 //Countdown Event|倒计时事件
@@ -77,6 +167,4 @@ event.action = cons(e => {
 });
 handleEvent(event);
 //Copy Above as the constructor|复制以上代码作为构造器
-
-
 ```
